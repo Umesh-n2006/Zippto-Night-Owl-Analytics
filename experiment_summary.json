@@ -1,0 +1,152 @@
+{
+  "assigned_users": {
+    "free_delivery": 21098,
+    "control": 20902
+  },
+  "night_orders_lift_pct": 14.85,
+  "metrics": [
+    {
+      "Metric": "Night orders per assigned user",
+      "Free minus control": "+0.0966",
+      "95% CI": "0.0670 to 0.1262",
+      "p-value": "<0.001"
+    },
+    {
+      "Metric": "Any night-order conversion",
+      "Free minus control": "+0.35 percentage points",
+      "95% CI": "\u22120.43 to +1.14 pp",
+      "p-value": "0.38"
+    },
+    {
+      "Metric": "Night AOV",
+      "Free minus control": "+\u20b90.99",
+      "95% CI": "\u2212\u20b94.21 to +\u20b96.19",
+      "p-value": "0.71"
+    },
+    {
+      "Metric": "Night contribution / user (pre fixed store cost)",
+      "Free minus control": "\u2212\u20b912.48",
+      "95% CI": "\u2212\u20b914.16 to \u2212\u20b910.80",
+      "p-value": "<0.001"
+    },
+    {
+      "Metric": "All-period contribution / user (pre fixed store cost)",
+      "Free minus control": "\u2212\u20b97.47",
+      "95% CI": "\u2212\u20b913.77 to \u2212\u20b91.16",
+      "p-value": "0.02"
+    },
+    {
+      "Metric": "Pre-period all-order frequency",
+      "Free minus control": "\u22120.0065 orders/user",
+      "95% CI": "\u22120.0648 to +0.0517",
+      "p-value": "0.83"
+    },
+    {
+      "Metric": "Pre-period GMV / user",
+      "Free minus control": "\u2212\u20b911.13",
+      "95% CI": "\u2212\u20b946.19 to +\u20b923.93",
+      "p-value": "0.53"
+    },
+    {
+      "Metric": "Pre-period margin / user",
+      "Free minus control": "\u2212\u20b92.17",
+      "95% CI": "\u2212\u20b98.26 to +\u20b93.92",
+      "p-value": "0.48"
+    },
+    {
+      "Metric": "Sample-ratio mismatch test",
+      "Free minus control": "Split ~50.2% / 49.8%",
+      "95% CI": "\u2014",
+      "p-value": "0.339"
+    },
+    {
+      "Metric": "Signup date difference",
+      "Free minus control": "Free group +2.95 days average",
+      "95% CI": "+0.74 to +5.16 days",
+      "p-value": "0.009"
+    }
+  ],
+  "weekly": [
+    {
+      "week": 9,
+      "group": "control",
+      "orders_per_user": 0.07937039517749497
+    },
+    {
+      "week": 9,
+      "group": "free_delivery",
+      "orders_per_user": 0.10839890036970329
+    },
+    {
+      "week": 10,
+      "group": "control",
+      "orders_per_user": 0.07889197206008994
+    },
+    {
+      "week": 10,
+      "group": "free_delivery",
+      "orders_per_user": 0.10034126457484122
+    },
+    {
+      "week": 11,
+      "group": "control",
+      "orders_per_user": 0.08511147258635537
+    },
+    {
+      "week": 11,
+      "group": "free_delivery",
+      "orders_per_user": 0.09536448952507347
+    },
+    {
+      "week": 12,
+      "group": "control",
+      "orders_per_user": 0.07903549899531145
+    },
+    {
+      "week": 12,
+      "group": "free_delivery",
+      "orders_per_user": 0.09043511233292255
+    },
+    {
+      "week": 13,
+      "group": "control",
+      "orders_per_user": 0.08013587216534303
+    },
+    {
+      "week": 13,
+      "group": "free_delivery",
+      "orders_per_user": 0.08830220874016495
+    },
+    {
+      "week": 14,
+      "group": "control",
+      "orders_per_user": 0.08147545689407712
+    },
+    {
+      "week": 14,
+      "group": "free_delivery",
+      "orders_per_user": 0.09166745663096028
+    },
+    {
+      "week": 15,
+      "group": "control",
+      "orders_per_user": 0.08185819538800115
+    },
+    {
+      "week": 15,
+      "group": "free_delivery",
+      "orders_per_user": 0.08797042373684709
+    },
+    {
+      "week": 16,
+      "group": "control",
+      "orders_per_user": 0.08425031097502632
+    },
+    {
+      "week": 16,
+      "group": "free_delivery",
+      "orders_per_user": 0.08422599298511707
+    }
+  ],
+  "method_note": "User-level intent-to-treat; Welch two-sample mean tests, approximate normal 95% CIs; conversion uses two-proportion comparison. Fixed night store costs excluded from experiment user-level margin because they are shared operational fixed costs; report separately."
+}
